@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ludovica Sidoti - Links">
+    <title>Ludovica Sidoti - Links</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 680px;
+            width: 100%;
+        }
+
+        .profile {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .profile-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: white;
+            margin: 0 auto 1.5rem;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: #667eea;
+        }
+
+        h1 {
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .bio {
+            color: rgba(255,255,255,0.9);
+            font-size: 1.1rem;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .link-item {
+            background: white;
+            padding: 1.25rem;
+            border-radius: 12px;
+            text-decoration: none;
+            color: #333;
+            display: block;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+            font-weight: 500;
+            font-size: 1.05rem;
+        }
+
+        .link-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+            background: #f8f9fa;
+        }
+
+        .link-icon {
+            margin-right: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            color: rgba(255,255,255,0.8);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.75rem;
+            }
+            
+            .profile-image {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="profile">
+            <div class="profile-image">LS</div>
+            <h1>Ludovica Sidoti</h1>
+            <p class="bio">Welcome! Here are my links.</p>
+        </div>
+
+        <div class="links">
+            <a href="https://ludovicasidoti.com" class="link-item">
+                <span class="link-icon">🌐</span>
+                Personal Website
+            </a>
+            
+            <a href="https://ludo.blog" class="link-item">
+                <span class="link-icon">✈️</span>
+                Travel Blog
+            </a>
+            
+            <a href="https://github.com/davidorban/ludovicasidoti" class="link-item">
+                <span class="link-icon">💻</span>
+                GitHub
+            </a>
+            
+            <a href="mailto:contact@example.com" class="link-item">
+                <span class="link-icon">📧</span>
+                Email Me
+            </a>
+            
+            <!-- Add more links here -->
+            <!-- 
+            <a href="https://instagram.com/username" class="link-item">
+                <span class="link-icon">📸</span>
+                Instagram
+            </a>
+            
+            <a href="https://twitter.com/username" class="link-item">
+                <span class="link-icon">🐦</span>
+                Twitter
+            </a>
+            
+            <a href="https://linkedin.com/in/username" class="link-item">
+                <span class="link-icon">💼</span>
+                LinkedIn
+            </a>
+            -->
+        </div>
+
+        <footer>
+            <p>&copy; 2025 Ludovica Sidoti</p>
+        </footer>
+    </div>
+</body>
+</html>
