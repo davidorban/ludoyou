@@ -1,10 +1,10 @@
-# Ludo.You - Link List
+# Meet Lulu - Link List
 
 A simple link list page for Ludovica Sidoti.
 
 ## Live Site
 
-https://ludo.you
+https://meetlulu.org
 
 ## Customization
 
@@ -16,7 +16,7 @@ Edit `index.html` to:
 
 ## DNS Configuration
 
-Add these A records at your domain registrar for ludo.you:
+Add these A records at your domain registrar for meetlulu.org:
 ```
 185.199.108.153
 185.199.109.153
